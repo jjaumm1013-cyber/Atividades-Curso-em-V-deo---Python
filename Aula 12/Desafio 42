@@ -1,0 +1,22 @@
+"""
+Refaça o desafio 35 dos triângulos, acrescentando o recurso de mostrar que tipo de triângulo será formado:
+1. Equilátero: Todos os lados são iguais
+2. Isósceles: Dois lados iguais
+3. Escaleno: Todos os lados são diferentes
+"""
+
+a = int (input ("Informe o tamanho da primeira reta: "))
+b = int (input ("Informe o tamanho da segunda reta: "))
+c = int (input ("Informe o tamanho da terceira reta: "))
+
+if a + b > c and a + c > b and b + c > a:
+    print ("Estas três retas podem formar um triângulo.")
+    if a == b == c:
+        print ("Este triângulo é EQUILÁTERO.")
+    elif a == b or b == c or a == c:
+        print ("Este triângulo é ISÓSCELES.")
+    else:
+        print ("Este triângulo é ESCALENO.") 
+else:
+    print ("Estas três retas NÃO podem formar um triângulo.")
+

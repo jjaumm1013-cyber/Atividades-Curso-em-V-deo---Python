@@ -1,0 +1,44 @@
+"""
+Faça um programa que leia o nome e peso de várias pessoas, guardando tudo em uma lista. No
+final, mostre:
+a) Quantas pessoas foram cadastradas;
+b) Uma listagem com as pessoas mais pesadas;
+c) Uma listagem com as pessoas mais leves.
+"""
+
+pessoa = list()
+pessoa_provisorio = list()
+cont_pessoas = 0
+mais_pes = mais_lev = 0
+continua = " "
+
+while True:
+    continua = " "
+    pessoa_provisorio.append (str (input ("Informe qual o seu nome: ")))
+    pessoa_provisorio.append (int (input ("Informe qual o seu peso: ")))
+    pessoa.append (pessoa_provisorio[:])
+    cont_pessoas += 1
+    
+    if mais_pes == 0 and mais_lev == 0:
+        mais_pes = pessoa_provisorio[1]
+        mais_pes = pessoa_provisorio[1]
+    if pessoa_provisorio[1] < mais_lev:
+        mais_lev = pessoa_provisorio[1]
+    if pessoa_provisorio[1] > mais_pes:
+        mais_pes = pessoa_provisorio[1]
+
+    pessoa_provisorio.clear()
+
+    continua = (str (input ("Deseja continuar? [S/N] "))).strip().upper()
+    while continua not in "SsNn":
+        print ("Comando não identificado. Tente novamente!")
+        continua = (str (input ("Deseja continuar? [S/N] "))).strip().upper()
+    if continua == "N":
+        break
+
+
+print (f"Foram cadastradas {cont_pessoas} pessoas.")
+print (f"A pessoa mais pesada ")
+
+
+

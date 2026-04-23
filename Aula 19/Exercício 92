@@ -1,0 +1,23 @@
+"""
+Crie um programa que leia o nome, ano de nascimento e carteira de trabalho e cadastre-os (com idade) em um dicionário. Se por acaso a CTPS for diferente de zero, o dicionário receberá também o ano de contratação e o salário. Calcule e acrescente, além da idade, com quantos anos a pessoa vai se aposentar.
+"""
+
+dados = dict()
+
+dados['Nome'] = str (input ("Digite qual o seu nome: "))
+ano_nascimento = int (input ("Digite em qual ano você nasceu: "))
+idade = 2026 - ano_nascimento
+dados['Idade'] = idade
+ctps = int (input ("Digite qual a sua CTPS (0 se não tiver): "))
+if ctps != 0:
+    dados['CTPS'] = ctps
+    dados['Ano de contratação'] = int (input ("Digite em qual ano você foi contratado: "))
+    dados['Salário'] = int (input ("Digite qual é o seu salário: R$ "))
+    tempo_trabalho = 2026 - dados['Ano de contratação']
+    tempo_aposentadoria = 35 - tempo_trabalho
+    idade_aposentadoria = idade + tempo_aposentadoria
+
+for k, v in dados.items():
+    print (f'O(a) {k} é {v}')
+if ctps != 0:
+    print (f"O(A) {dados['Nome']} poderá se aposentar com {idade_aposentadoria} anos de idade.")

@@ -1,0 +1,33 @@
+"""
+Crie um programa que vai ler vários números e colocar em uma lista. Depois disso, crie duas
+listas extras que vão conter apenas os valores pares e os valores ímpares digitados,
+respectivamente. Ao final, mostre o conteúdo das três listas geradas.
+"""
+
+lista_a = []
+lista_b = []
+lista_c = []
+continua = " "
+
+while True:
+    if continua == "N":
+        break
+    continua = " "
+
+    num = int (input ("Informe um valor a ser adicionado à lista: "))
+    if num % 2 == 0:
+        lista_a.append(num)
+        lista_b.append(num)
+    else:
+        lista_a.append(num)
+        lista_c.append(num)
+
+    continua = str (input ("Deseja inserie outro valor? [S/N] ")).strip().upper()
+    while continua not in "SsNn":
+        print ("Valor não reconhecido! Tente novamente!")
+        continua = str (input ("Deseja inserie outro valor? [S/N] ")).strip().upper()
+
+print ("Segue abaixo respectivamente: Lista de números pares, lista de números ímpares e lista completa de valores.")
+print (lista_b)
+print (lista_c)
+print (lista_a)

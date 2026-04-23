@@ -1,0 +1,28 @@
+"""
+Faça um programa que leia 5 valores numéricos e guarde-os em uma lista. No final, mostre o
+maior e o menor valor digitado e as suas respectivas posições na lista.
+"""
+
+lista = []
+mai = 0
+mai = 0
+for v in range (0, 5):
+    lista.append(int(input("Digite um valor: ")))
+    if v == 0:
+        mai = men = lista[v]
+    else:
+        if lista[v] > mai:
+            mai = lista[v]
+        if lista[v] < men:
+            men = lista[v]
+
+print (f"Você digitou os valores {lista}")
+print (f"O maior valor digitado foi {mai} nas posições ", end = "")
+for i, c in enumerate (lista):
+    if c == mai:
+        print (f"{i}...", end = "")
+
+print (f"\nO menor valor digitado foi {men} nas posições ", end = "")
+for i, c in enumerate (lista):
+    if c == men:
+        print (f"{i}...", end = "")

@@ -1,0 +1,33 @@
+"""
+Crie um programa que leia a idade e o sexo de várias pessoas. A cada pessoa cadastrada, o
+programa deverá perguntar se o usuário quer ou não continuar. no final, mostre:
+a) Quantas pessoas tem mais de 18 anos;
+b) quantos homens foram cadastrados;
+c) quantas mulheres tem menos de 20 anos.
+"""
+cont1 = cont2 = cont3 = cont4 = 0
+
+while True:
+    cont4 += 1
+    idade = int (input (f"Informe qual é a idade da {cont4}ª pessoa: "))
+    sexo = " "
+    while sexo not in "MF":
+        sexo = str (input ("Informe qual é o sexo dessa pessoa [M/F]: ")).strip().upper()[0]
+
+    if idade > 18:
+        cont1 += 1
+    if sexo == 'M':
+        cont2 += 1
+    if sexo == 'F' and idade < 20:
+        cont3 += 1
+    
+    seguir = " "
+    while seguir not in "SN":
+        seguir = str (input ("Deseja continuar? [S/N] ")).strip().upper()[0]
+    if seguir == "N":
+        break
+
+print ("Segue abaixo informações da listagem:")
+print (f"{cont1} pessoa(s) tem mais de 18 anos;")
+print (f"{cont2} homem(s) foram cadastrados;")
+print (f"{cont3} mulher(es) tem menos de 20 anos.")

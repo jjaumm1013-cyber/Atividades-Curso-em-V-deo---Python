@@ -1,0 +1,33 @@
+"""
+Faça um programa que leia um número de 0 a 9999 e mostre na tela cada um dos dígitos separados
+Ex: Digite o um número: 1834
+Unidade: 4
+Dezena: 3
+Centena: 8
+Milhar: 1
+"""
+# Primeira Solução:
+n = int (input ("Informe um número entre 0 e 9999: "))
+número = str (n)
+
+print ("A unidade do número informado é: ",número [3])
+print ("A dezena do número informado é: ", número [2])
+print ("A centena do número informado é: ", número [1])
+print ("O Milhar do número informado é: ", número [0])
+
+# Segunda solução (mais completa):
+
+n = int (input ("Informe um número entre 0 e 9999: "))
+u = n // 1 % 10
+d = n // 10 % 10
+c = n // 100 % 10
+m = n // 1000 % 10
+
+print ("A unidade do número informado é: ",u)
+print ("A dezena do número informado é: ", d)
+print ("A centena do número informado é: ", c)
+print ("O Milhar do número informado é: ", m)
+
+
+
+

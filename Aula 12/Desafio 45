@@ -1,0 +1,33 @@
+"""
+Crie um programa que faça o computador jogar Jokenpô com você.
+"""
+import random
+
+print ("VAMOS JOGAR PEDRA, PAPEL OU TESOURA?")
+
+
+opções = ["Pedra" , "Papel" , "Tesoura"]
+escolha_da_máquina = random.choice (opções)
+print ("Opção da máquina escolhida. Faça a sua jogada!")
+
+escolha_do_jogador = str (input ("Escolha entre Pedra, Papel ou Tesoura: "))
+
+print ("A máquina escolheu {}.".format(escolha_da_máquina))
+print ("Você escolheu {}.".format(escolha_do_jogador))
+
+
+if escolha_do_jogador == escolha_da_máquina:
+    print ("O jogo terminou empatado.")
+elif escolha_do_jogador == "Pedra" and escolha_da_máquina == "Tesoura":
+    print ("Parabéns! Você foi o vencedor!")
+elif escolha_do_jogador == "Tesoura" and escolha_da_máquina == "Papel":
+    print ("Parabéns! Você foi o vencedor!")
+elif escolha_do_jogador == "Papel" and escolha_da_máquina == "Pedra":
+    print ("Parabéns! Você foi o vencedor!")
+elif escolha_da_máquina == "Pedra" and escolha_do_jogador == "Tesoura":
+    print ("Que pena, não foi dessa vez!")
+elif escolha_da_máquina == "Tesoura" and escolha_do_jogador == "Papel":
+    print ("Que pena, não foi dessa vez!")
+elif escolha_da_máquina == "Papel" and escolha_do_jogador == "Pedra":
+    print ("Que pena, não foi dessa vez!")
+

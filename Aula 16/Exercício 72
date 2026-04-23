@@ -1,0 +1,20 @@
+"""
+Crie um programa que tenha uma tupla totalmente preenchida com uma contagem por extenso,
+de zero até 20.
+Seu programa deverá ler pelo teclado (entre 0 e 20) e mostrá-lo por extenso.
+"""
+
+tupla = ('Zero', 'Um', 'Dois', 'Três', 'Quatro', 'Cinco', 'Seis', 'Sete',
+         'Oito', 'Nove', 'Dez', 'Onze', 'Doze', 'Treze', 'Catorze', 'Quinze',
+           'Dezesseis', 'Dezessete', 'Dezoito', 'Dezenove', 'Vinte')
+
+num = -1
+
+while num > 20 or num < 0:
+    num = int (input (('Escolha um número inteiro de 0 a 20: ')))
+    if num > 20 or num < 0:
+        print ("Número fora do intervalo. Tente novamente:")
+
+print (f"O número digitado foi {tupla[num]}")
+
+    

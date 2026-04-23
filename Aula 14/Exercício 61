@@ -1,0 +1,16 @@
+"""
+Refaça o desafio 051, lendo o primeiro termo e a razão de uma PA, mostrando os 
+10 primeiros termos da prograssão aritmética usando a estrutura 'while'.
+"""
+
+primeiro_termo = int (input ("Informe qual será o primeiro termo da P.A.: "))
+razão = int (input ("Informe qual é a razão da P.A.: "))
+n1 = primeiro_termo
+cont = 1
+
+while cont <= 10:
+    print (n1, end=" ")
+    n1 = n1 + razão
+    cont += 1
+
+print ("Fim")

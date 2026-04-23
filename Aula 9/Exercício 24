@@ -1,0 +1,17 @@
+"""
+Crie um programa que leia o nome de uma cidade e diga se ela começa ou não com o nome "Santo"
+"""
+
+# Primeira solução:
+
+cidade = str (input ("Informe sua cidade de nascimento: "))
+
+print ("A cidade informada começa com 'Santo'?")
+print ('santo' in cidade.lower())
+
+# Segunda solução:
+
+cidade = str (input ("Informe sua cidade de nascimento: ").strip())
+
+print (cidade[:5].lower() == "santo")
+

@@ -1,0 +1,34 @@
+"""
+Aprimore o desafio 93 para que ele funcione com vários jogadores, incluindo um sistema de visualização de detalhes do aproveitamento de cada jogador.
+"""
+
+estatísticas = dict()
+banco_de_dados = (list)
+gols = list()
+soma = 0
+
+estatísticas['Nome'] = str (input ("Digite o nome do jogador: "))
+estatísticas['Partida(s)'] = int (input ("Informe quantas partidas este jogador disputou: "))
+
+for c in range (estatísticas['Partida(s)']):
+    gols_marcados = (int (input (f"Informe quantos gols o jogador marcou na {c+1}ª partida: ")))
+    soma += gols_marcados
+    gols.append (gols_marcados)
+
+estatísticas['Gol(s) por partida'] = gols
+estatísticas['Total de gol(s)'] = soma
+
+print ('-=' * 30)
+print (estatísticas)
+
+print ('-=' * 30)
+for k, v in estatísticas.items():
+    print (f'{k}: {v}')
+
+print ('-=' * 30)
+print (f'O jogador {estatísticas['Nome']} jogou {estatísticas['Partida(s)']} partidas.')
+
+for j in range (estatísticas['Partida(s)']):
+    print (f'  => na partida {j+1}, fez {gols[j]} gol(s).')
+
+print (f'Foi um total de {soma} gol(s)')

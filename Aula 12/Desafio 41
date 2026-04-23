@@ -1,0 +1,27 @@
+"""
+A confederação nacional de natação precisa de um programa que leia o ano de nascimento de
+um atleta e mostra a sua categoria, de acordo com a idade:
+1. Até 9 anos: Mirim
+2. Até 14 anos: Infantil
+3. Até 19 anos: Junior
+4. Até 25 anos: Sênior
+5. Acima de 20 anos: Master
+"""
+
+from datetime import date
+nascimento = int (input ("Informe qual o ano de nascimento do atleta: "))
+atual = date.today().year
+idade = atual - nascimento
+print ("O atleta atualmente tem {} anos.".format (idade))
+
+if  idade <= 9:
+    print ("O atleta participa da categoria MIRIM.")
+elif 9 < idade <= 14:
+    print ("O atleta participa da categoria INFANTIL.")
+elif 14 < idade <= 19:
+    print ("O atleta participa da categoria JUNIOR.")
+elif 19 < idade <= 25:
+    print ("O atleta participa da categoria SÊNIOR.")
+else:
+    print ("O atleta participa da categoria MASTER.")
+

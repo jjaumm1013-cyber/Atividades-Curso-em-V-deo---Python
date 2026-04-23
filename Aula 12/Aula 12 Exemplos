@@ -1,0 +1,10 @@
+# Exemplos
+
+nome = str(input("Qual é o seu nome? "))
+
+if nome == "João":
+    print ("Que nome lindo!")
+elif nome == "Pedro" or nome == "Maria" or nome == "Paulo":
+    print ("Que nome horrível!")
+else:
+    print (("Bom dia, {}!").format (nome))

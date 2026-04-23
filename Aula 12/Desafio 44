@@ -1,0 +1,29 @@
+"""
+Elabore um programa que calcule o valor a ser pago por um produto, considerando 
+o seu preço normal e a condição de pagamento.
+1. A vista dinheiro / cheque: 10% de desconto
+2. A vista cartão: 5% de desconto
+3. Em atté 2x no cartão: Preço normal
+4. 3x ou mais no cartão: 20% de juros
+"""
+
+valor = float (input ("Informe qual é o valor original do produto: R$ "))
+print ("selecione qual será o método de pagamento: " \
+"[ 1 ] À vista no dinheiro ou cheque " 
+"[ 2 ] À vista no cartão " \
+"[ 3 ] Em até 2x no cartão " \
+"[ 4 ] 3x ou mais no cartão")
+
+método = int (input ("Selecione uma das opções acima (de 1 a 4): R$ "))
+
+if método == 1:
+    print ("O valor a ser pago é de R$ {:.2f}, já com o desconto aplicado.".format(valor * 0.9))
+elif método == 2:
+    print ("O valor a ser pago é de R$ {:.2f}, já com o desconto aplicado".format (valor * 0.95))
+elif método == 3:
+    print ("O valor a ser pago são duas parcelas de R$ {:.2f} e não tem desconto a ser aplicado.".format (valor/2))
+elif método == 4:
+    parcelas = int (input("Informe qual a quantidade de parcelas: "))
+    print ("O valor a ser pago são {} parcelas de R$ {:.2f}, já com o juros aplicado.".format (parcelas,((valor*1.2)/parcelas)))
+else:
+    print ("Método de pagamento não identificado, tente novamente.")

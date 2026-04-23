@@ -1,0 +1,18 @@
+"""
+Escreva um programa para aprovar o empréstimo bancário para a compra de uma casa. O programa vai perguntar
+O valor da casa, o salário do comprador e em quantos anos ele vai pagar.
+Calcule o valor da prestação mensal, sabendo que ela não pode exceder 30% do salário ou então o empréstimo
+será negado.
+"""
+
+valor_casa = int (input ("Informe qual o valor do imóvel: R$"))
+salário = int (input ("Informe qual é o salário do grupo familiar: R$"))
+anos = int (input ("Informe em quantos anos o financiamento será pago: R$"))
+
+prestação_mensal = salário * 0.30
+financiamento = (prestação_mensal * 12) * anos
+
+if financiamento >= valor_casa:
+    print ("O financiamento foi aprovado! O valor da parcela mensal é de R${}.".format (prestação_mensal))
+else:
+    print ("O financiamento foi negado. O usuário não possui crédito suficiente.")

@@ -1,0 +1,52 @@
+"""
+Crie um programa que leia nome e duas n otas de vários alunos e guarde tudo em uma lista composta. No final, mostre um boletim contendo a média de cada um e permita que o usuário possa mostrar as notas de cada aluno individualmente.
+"""
+
+lista = []
+lista_apoio = []
+lista_média = []
+cont = 0
+continua = " "
+
+while True:
+    lista_apoio.append (str  (input ("Informe o nome do aluno: ")))
+    soma = 0
+    média = 0
+    for c in range (2):
+        nota = (float (input (f"Informe a {c+1}ª nota: ")))
+        lista_apoio.append (nota)
+        soma += nota
+    média = soma / 2
+    cont += 1
+    lista.append (lista_apoio[:])
+    lista_média.append(f"{média:.2f}")
+    lista_apoio.clear()
+    continua = str (input ("Deseja inserir outro aluno? [S/N] ")).upper().strip()
+    while continua not in "SN":
+        print ("Comando não identificado. Tente novamente!")
+        continua = str (input ("Deseja inserir outro aluno? [S/N] ")).upper().strip()
+    if continua == "N":
+        break
+print ("FIM DO PROGRAMA!")
+print (lista)
+
+continua = " "
+print ("-=" * 30)
+print ("BOLETIM ESCOLAR")
+print ("-=" * 30)
+
+while True:
+    aluno = int (input (f"Informe (de 1 a {cont}) qual o aluno você deseja verificar a média: "))
+    while aluno < 1 or aluno > cont:
+        print ("Comando inválido! tente novamente!")
+        aluno = int (input (f"Informe (de 1 a {cont} qual o aluno você deseja verificar a média: )"))
+    print (f"A nota média do aluno {lista[aluno-1][0]} foi {lista_média[aluno-1]}")
+    continua = str (input ("Deseja inserir outro aluno? [S/N] ")).upper().strip()
+    while continua not in "SN":
+        print ("Comando não identificado. Tente novamente!")
+        continua = str (input ("Deseja inserir outro aluno? [S/N] ")).upper().strip()
+    if continua == "N":
+        break
+
+print ("PROGRAMA FINALIZADO")
+

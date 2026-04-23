@@ -1,0 +1,13 @@
+"""
+Escreva um programa que leia a velocidade de um carro. Se ele ultrapassar 80 km/h, mostre uma
+mensagem dizendo que ele foi multado. A multa vai custar R$ 7,00 para cada Km acima do limite.
+"""
+
+velocidade = int (input ("Informe a velocidade do carro (em Km/h): "))
+
+if velocidade > 80:
+    multa = (velocidade - 80) * 7
+    print ("Você ultrapassou o limite por {} km/h e deverá pagar uma multa de R$ {},00.".format ((velocidade - 80) ,multa ))
+
+else:
+    print ("Você passou abaixo do limite de velocidade.") 

@@ -1,0 +1,14 @@
+"""
+Faça um programa que leia o sexo de uma pessoa, mas só aceite os valores 'M' ou 'F'.
+Caso esteja errado, peça a digitação novamente até ter um valor correto.
+"""
+sexo = 0
+while sexo != 'M' and sexo != 'F':
+    sexo = str (input ("Infome qual é o seu sexo [M/F]: ")).upper().strip()
+    if sexo == 'M':
+        print ("O seu sexo é MASCULINO.")
+    elif sexo == 'F':
+        print ("O seu sexo é FEMININO.")
+    else:
+        print ("Informação não identificada, tente novamente.")
+print ("Fim")

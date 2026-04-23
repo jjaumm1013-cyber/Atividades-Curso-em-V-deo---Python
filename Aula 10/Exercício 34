@@ -1,0 +1,12 @@
+"""
+Escreva um programa que pergunte o salário de um funcionário e calcule o valor do seu aumento.
+Para salários superiores a R$ 1250,00, calcule um aumento de 10%.
+Para os inferiores ou iguais, o aumento é de 15%.
+"""
+
+salário = float (input ("Informe qual é o salário do funcionário: "))
+
+if salário <= 1250:
+    print ("O novo salário do funcionário R$ {:.2f} e o aumento foi de R${:.2f}.".format (salário * 1.15 , salário * 0.15))
+else:
+    print ("O novo salário do funcionário R$ {:.2f} e o aumento foi de R${:.2f}.".format (salário * 1.1 , salário * 0.1))

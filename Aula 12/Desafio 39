@@ -1,0 +1,18 @@
+"""
+Faça um programa que leia o ano de nascimento de um jovem e informe de acordo com sua idade:
+1. Se ele ainda vai se alistar ao serviço militar;
+2. Se é a hora de se alistar;
+3. Se já passou do tempo do tempo do alistamento.
+Seu programa também deverá mostrar o tempo que falta ou que passou do prazo.
+"""
+from datetime import date
+
+nascimento = int (input ("Informe o seu ano de nascimento: "))
+atual = date.today().year
+
+if atual - nascimento > 18:
+    print ("Você já deveria ter se alistado a {} anos.".format ((atual - nascimento) - 18))
+elif atual - nascimento < 18:
+    print ("Você deverá se alistar em {} anos.".format(18 - (atual-nascimento)))
+else:
+    print ("Você deve se alistar este ano.")

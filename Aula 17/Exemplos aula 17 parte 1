@@ -1,0 +1,35 @@
+num = (2, 5, 9, 1)
+print (num)
+
+num = [2, 5, 9, 1]
+
+print (num)
+num[2] = 3
+
+# num[4] = 7 -> Erro, 4 não é um intervalo válido para essa lista
+print (num)
+
+num.append(7)
+print (num)
+
+num.sort()
+print (num)
+
+num.sort(reverse=True)
+print (num)
+
+num.insert(2, 0)
+print (num)
+
+num.pop()
+print (num)
+
+num.pop(2)
+print (num)
+
+if 4 in num:
+    num.remove(4)
+else:
+    print ("Não achei o número 4")
+
+print (f"Essa lista tem {len(num)} elementos.")

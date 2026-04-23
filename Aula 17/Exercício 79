@@ -1,0 +1,31 @@
+"""
+Crie um programa onde o usuário possa digitar vários valores numéricos e cadastre-os em 
+uma lista. Caso o número já exista lá dentro, ele não será adicionado. No final, serão
+exibidos todos os valores únicos digitados, em ordem crescente.
+"""
+
+lista = []
+continua = " "
+
+while True:
+    if continua == "N":
+        break
+    continua = ""
+
+    num = int (input ("Informe o valor que você deseja adicionar à lista: "))
+    if num in lista:
+        print ("Este número já foi adicionado à lista.")
+    else:
+        lista.append (num)
+        print ("Valor adicionado com sucesso!")
+
+    continua = str (input ("Você deseja inserir outro valor? [S/N] ")).strip().upper()
+    if continua not in "SsNn":
+        print ("Valor não identificado. Tente novamente.")
+
+print ("PROGRAMA ENCERRADO!")
+lista.sort()
+print (f"A lista de números informados em ordem crescente é {lista}")
+
+        
+    

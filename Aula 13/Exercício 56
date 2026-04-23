@@ -1,0 +1,35 @@
+"""
+Desenvolva um programa que leia nome, idade e sexo de 4 pessoas.
+no final o programa deve mostrar:
+1. A média de idade do grupo;
+2. Qual é o nome do homem mais velho;
+3. Quantas mulheres têm menos de 20 anos
+"""
+from datetime import date
+
+soma_idade = 0
+idade_homem_mais_velho = 0
+nome_homem_mais_velho = 0
+cont_mulheres = 0
+ano_atual = date.today().year
+
+for p in range (1 , 5):
+    print ("----- {}ª PESSOA -----".format (p))
+    nome = str (input ("Nome: ")).strip()
+    idade = int (input ("idade: "))
+    sexo = str (input ("Sexo [M/F]: ")).strip()
+    soma_idade += idade
+    if sexo == "M":
+        idade_homem_mais_velho = idade
+        nome_homem_mais_velho = nome
+        if idade > idade_homem_mais_velho:
+            idade_homem_mais_velho = idade
+            nome_homem_mais_velho = nome
+    if sexo == "F":
+        if ano_atual - (ano_atual - idade) < 20:
+            cont_mulheres += 1
+
+print ("A média de idade do grupo é {}.".format (soma_idade/4))
+print ("O nome do homem mais velho é {}.".format (nome_homem_mais_velho))
+print ("{} mulher(es) tem menos de 20 anos.".format (cont_mulheres))
+

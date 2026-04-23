@@ -1,0 +1,37 @@
+"""
+Crie um programa que leia o nome e o preço de vários produtos. O programa deverá perguntar
+se o usuário vai continuar. No final, mostre:
+a) Qual é o total gasto na compra;
+b) Quantos produtos custam mais de R$ 1000.00;
+c) Qual é o nome do produto mais barato.
+"""
+
+nome = 0
+preço = 0
+continuar = " "
+soma = 0
+cont = 0
+menor_preço = 99999999
+menor_nome = " "
+
+while True:
+    if continuar == "N":
+        break
+    nome = str (input ("Informe qual é o nome do produto: "))
+    preço = float (input ("informe qual é o valor do produto: R$ "))
+    soma += preço
+    if preço > 1000:
+        cont += 1
+    if menor_preço > preço:
+        menor_preço = preço
+        menor_nome = nome
+    
+    continuar = " "
+    while continuar not in "SN":
+        continuar = str (input ("Deseja inserir outro produto? [S/N] ")).upper().strip()[0]
+    
+print (f"O total gasto na compra foi R$ {soma:.2f};")
+print (f"{cont} produtos custam mais do que R$ 1000.00;")
+print (f"O nome do produto mais barato é {menor_nome}.")
+
+

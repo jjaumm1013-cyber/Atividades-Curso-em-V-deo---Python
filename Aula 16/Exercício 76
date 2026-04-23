@@ -1,0 +1,26 @@
+"""
+crie um programa que tenha uma tupla [unica com nomes de produtos e seu respectivos preços na
+sequeência.
+No final, mostre uma listagem de preços, organizando os dados em forma tabular.
+"""
+
+listagem = ('Lápis', 1.75, 
+            'Borracha', 2,
+            'Caderno', 15.90,
+            'Estojo', 25.00,
+            'Transferidor', 4.20,
+            'Mochila', 120.30,
+            'Canetas', 22.50,
+            'Livro', 34.00)
+
+print ("-" * 42)
+print (f"{"LISTAGEM DE PREÇOS":^42}")
+print ("-" * 42)
+
+for pos in range (0, len(listagem)):
+    if pos % 2 == 0:
+        print (f"{listagem[pos]:.<30}", end = " ")
+    else:
+        print (f"R$ {listagem[pos]:>2.2f}")
+
+print ("-" * 42)

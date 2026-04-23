@@ -1,0 +1,22 @@
+"""
+Crie um programa que leia uma frase qualquer e diga se ela é um palíndromo,
+desconsiderando os espaços.
+
+ex: 
+1. apos a sopa
+2. a sacada da casa
+3. a torre da derrota
+4. anotaram a data da maratona
+"""
+
+frase = str (input ("Digite uma frase: ")).strip().upper()
+palavras = frase.split()
+junto = "".join(palavras)
+inverso = ""
+for letra in range (len(junto) - 1 , -1 , -1):
+    inverso += junto[letra]
+    print (junto[letra])
+if junto == inverso:
+    print ("A frase escolhida é um palíndromo.")
+else:
+    print ("A frase escolhida não é um palíndromo.")
